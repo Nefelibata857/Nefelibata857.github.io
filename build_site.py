@@ -225,7 +225,7 @@ html = f'''<!DOCTYPE html>
           <div><dt>届别</dt><dd>2027 届</dd></div>
         </dl>
         <p class="lede">城市设计背景，关注居住、社区与城市更新中的公共空间如何被重新组织。这里收录五个项目——从西北小镇的韧性概念、西安老城的街区更新，到一处临街咖啡店三个月的驻场施工。</p>
-        <p class="facts">GPA 3.52（专业前 30%）<span>五个项目 · {TOTAL} 页图版</span></p>
+        <p class="facts">GPA 3.52（专业前 30%）<span>专业课程平均绩点：4.32（前10%）</span><span>五个项目 · {TOTAL} 页图版</span></p>
         <div class="cta">
           <a class="pri" href="{PDF_HREF}" download="{PDF_FILE}"><i>&darr;</i>下载作品集 PDF<small>{SIZE_PF}</small></a>
           <a href="{CV_HREF}" download="{CV_FILE}"><i>&darr;</i>下载简历 PDF<small>{SIZE_CV}</small></a>
